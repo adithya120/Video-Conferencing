@@ -20,7 +20,8 @@ app.use("/api/v1/users",userRoutes);
 
 
 const start = async()=>{
-    const connectionDb = mongoose.connect("mongodb+srv://user123:adityaDbUser@cluster0.ms6oyje.mongodb.net/")
+    // const connectionDb = mongoose.connect("mongodb+srv://user123:adityaDbUser@cluster0.ms6oyje.mongodb.net/")
+    const connectionDb = mongoose.connect("mongodb://localhost:27017/videoConfrencing")
     .then(()=>{
         console.log(`db is sucessfully connected `);
     })
